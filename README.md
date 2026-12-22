@@ -24,4 +24,4 @@ python main.py --help
 
 ## License
 
-MIT. See `LICENSE`.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE). It excludes Anthropic, PBC, so it is not an OSI-approved open source license.
